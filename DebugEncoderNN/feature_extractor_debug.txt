@@ -1,0 +1,7 @@
+
+=== DEBUG: feature extractor / context sensitivity ===
+feat1 norm : 1.1933361291885376
+feat2 norm : 0.5771149396896362
+||feat1 - feat2|| : 1.3154340982437134
+=== END DEBUG ===
+

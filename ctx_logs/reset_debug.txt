@@ -1,0 +1,2185 @@
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 26
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 51
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 76
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 826
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 851
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 876
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 901
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 926
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 951
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 976
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 1001
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 826
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 1026
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 851
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 876
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1051
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 826
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 826
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 851
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1076
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 851
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 876
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 901
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 876
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 1126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 901
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 926
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 1151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 926
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 951
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 1176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 951
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 976
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 901
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 976
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 1201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 1001
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 1001
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 826
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 926
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 1251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 851
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 1026
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 876
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 951
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 1276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 1051
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 976
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 1001
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 1301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1076
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 1101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 826
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 851
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 901
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 876
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 1151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 901
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 1351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 1376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 926
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 1026
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 1176
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 926
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 826
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 1051
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 1201
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1226
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 951
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 851
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1026
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 976
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 1251
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 876
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 1001
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 1076
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 951
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 1051
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 701
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 1101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 1276
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 726
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 576
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 1126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15, 'context_id': 6}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.15}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.15
+
+[RESET] Episode 1026
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 601
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 1451
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 1301
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 751
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 976
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 1476
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 776
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 1076
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 626
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 1001
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002, 'context_id': 9}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.4500000000000002}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.4500000000000002
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 901
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1051
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 1326
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 651
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 1501
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 1351
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 1126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25, 'context_id': 7}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 1.25}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.25
+
+[RESET] Episode 1376
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1076
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 1401
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1526
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 801
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65, 'context_id': 1}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.65}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.65
+
+[RESET] Episode 1101
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 826
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=3, context={'level_width': 400, 'level_index': 9, 'noise_seed': 30000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 926
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35, 'context_id': 8}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.35}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.35
+
+[RESET] Episode 1126
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 851
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=4, context={'level_width': 400, 'level_index': 12, 'noise_seed': 40000, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 676
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55
+
+[RESET] Episode 1151
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001, 'context_id': 3}
+[RESET] CARLMarioEnv context_id=1, context={'level_width': 400, 'level_index': 3, 'noise_seed': 10000, 'mario_state': 0, 'mario_inertia': 0.8500000000000001}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.8500000000000001
+
+[RESET] Episode 876
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75, 'context_id': 2}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.75}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.75
+
+[RESET] Episode 1426
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95, 'context_id': 4}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 0.95}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.95
+
+[RESET] Episode 1551
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05, 'context_id': 5}
+[RESET] CARLMarioEnv context_id=2, context={'level_width': 400, 'level_index': 6, 'noise_seed': 20000, 'mario_state': 0, 'mario_inertia': 1.05}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=1.05
+
+[RESET] Episode 1
+[RESET] Wrapper context: {'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55, 'context_id': 0}
+[RESET] CARLMarioEnv context_id=0, context={'level_width': 400, 'level_index': 0, 'noise_seed': 0, 'mario_state': 0, 'mario_inertia': 0.55}
+[RESET] MarioEnv state: level_index=0, mario_state=0, mario_inertia=0.55

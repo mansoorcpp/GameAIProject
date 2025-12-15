@@ -48,7 +48,7 @@ GENERATOR_PATHS = sorted(
 
 @functools.lru_cache(maxsize=None)
 def load_generator(level_index: int) -> TOADGAN:
-    import carl.envs.mario.pcg_smb_env.toadgan.modules as models
+    from . import modules as models
 
     sys.modules["models"] = models
     gen_path = os.path.join(GENERATOR_DIR, GENERATOR_PATHS[level_index])

@@ -1,0 +1,6 @@
+
+=== DEBUG: zero-context ablation ===
+Mean reward with real context : 2.470 ± 3.100
+Mean reward with ZERO context : 1.240 ± 4.264
+=== END DEBUG ===
+

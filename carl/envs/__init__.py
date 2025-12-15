@@ -56,33 +56,33 @@ if found:
 
     __all__ += ["CARLBipedalWalker", "CARLLunarLander", "CARLVehicleRacing"]
 
-found = check_spec("brax")
-if found:
-    from carl.envs.brax import (
-        CARLBraxAnt,
-        CARLBraxHalfcheetah,
-        CARLBraxHopper,
-        CARLBraxHumanoid,
-        CARLBraxHumanoidStandup,
-        CARLBraxInvertedDoublePendulum,
-        CARLBraxInvertedPendulum,
-        CARLBraxPusher,
-        CARLBraxReacher,
-        CARLBraxWalker2d,
-    )
+# found = check_spec("brax")
+# if found:
+#     from carl.envs.brax import (
+#         CARLBraxAnt,
+#         CARLBraxHalfcheetah,
+#         CARLBraxHopper,
+#         CARLBraxHumanoid,
+#         CARLBraxHumanoidStandup,
+#         CARLBraxInvertedDoublePendulum,
+#         CARLBraxInvertedPendulum,
+#         CARLBraxPusher,
+#         CARLBraxReacher,
+#         CARLBraxWalker2d,
+#     )
 
-    __all__ += [
-        "CARLBraxAnt",
-        "CARLBraxHalfcheetah",
-        "CARLBraxHopper",
-        "CARLBraxHumanoid",
-        "CARLBraxHumanoidStandup",
-        "CARLBraxInvertedDoublePendulum",
-        "CARLBraxInvertedPendulum",
-        "CARLBraxPusher",
-        "CARLBraxReacher",
-        "CARLBraxWalker2d",
-    ]
+#     __all__ += [
+#         "CARLBraxAnt",
+#         "CARLBraxHalfcheetah",
+#         "CARLBraxHopper",
+#         "CARLBraxHumanoid",
+#         "CARLBraxHumanoidStandup",
+#         "CARLBraxInvertedDoublePendulum",
+#         "CARLBraxInvertedPendulum",
+#         "CARLBraxPusher",
+#         "CARLBraxReacher",
+#         "CARLBraxWalker2d",
+#     ]
 
 found = check_spec("py4j")
 if found:
@@ -107,7 +107,7 @@ if found:
     ]
 
 found = check_spec("distance")
-if found:
-    from carl.envs.rna import CARLRnaDesignEnv
+# if found:
+#     from carl.envs.rna.carl_rna import CARLRnaDesignEnv
 
-    __all__ += ["CARLRnaDesignEnv"]
+#     __all__ += ["CARLRnaDesignEnv"]

@@ -1,0 +1,9 @@
+
+=== DEBUG: context encoding check ===
+frames shape: (4, 84, 84)
+context shape: (16,)
+context vector: [1.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.         0.         0.
+ 0.         0.         0.         0.05000001]
+=== END DEBUG ===
+

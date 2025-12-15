@@ -6,6 +6,8 @@ __author__ = "Carolin Benjamins, Theresa Eimer, Frederik Schubert, André Bieden
 import datetime
 import importlib.util as iutil
 import warnings
+from . import envs #Remove if error occurs
+
 
 name = "CARL"
 package_name = "carl-bench"
